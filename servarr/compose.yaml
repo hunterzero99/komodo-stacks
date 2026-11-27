@@ -85,7 +85,6 @@ services:
       - ALL
   volumes:
   seerr-data:
-    external: true
     volumes:
     - /opt/docker/servarr/seerr:/config # optional path for seerr config
     - /mnt/data:/mnt # optional mount
