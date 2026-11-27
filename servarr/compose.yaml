@@ -80,7 +80,7 @@ services:
     - /opt/docker/servarr/seerr:/config # optional path for seerr config
     - /mnt/data:/mnt # optional mount
     - /opt/docker/servarr/_downloads:/media/_downloads # optional
-    restart: "unless-qstopped" # no | always | on-failure | unless--stopped
+    restart: "unless-stopped" # no | always | on-failure | unless--stopped
 
 #  readarr:
 #    image: lscr.io/linuxserver/readarr:develop
