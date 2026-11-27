@@ -64,6 +64,24 @@ services:
      - /opt/docker/servarr/_downloads:/media/_downloads # /mnt/usb_120gb/downloads | /opt/docker/htpc-tools/downloads
     restart: "unless-stopped" # no | always | on-failure | unless--stopped
 
+  seerr:
+    image: ghcr.io/linuxserver/seerr
+    container_name: seerr
+    hostname: seerr
+    environment:
+    - PUID=1000
+    - PGID=1000
+    - TZ=America/New_York
+    #- UMASK=002
+    ports:
+    - 8987:8987 #seerr_port (or standard if specific port not defined)
+    # Example: - 54321:54321 #standard_mapping
+    volumes:
+    - /opt/docker/servarr/seerr:/config # optional path for seerr config
+    - /mnt/data:/mnt # optional mount
+    - /opt/docker/servarr/_downloads:/media/_downloads # optional
+    restart: "unless-qstopped" # no | always | on-failure | unless--stopped
+
 #  readarr:
 #    image: lscr.io/linuxserver/readarr:develop
 #    container_name: readarr
