@@ -64,7 +64,6 @@ services:
      - /opt/docker/servarr/_downloads:/media/_downloads # /mnt/usb_120gb/downloads | /opt/docker/htpc-tools/downloads
     restart: "unless-stopped" # no | always | on-failure | unless--stopped
 
-services:
   seerr:
     image: ghcr.io/seerr-team/seerr:latest
     init: true
