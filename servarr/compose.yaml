@@ -65,7 +65,7 @@ services:
     restart: "unless-stopped" # no | always | on-failure | unless--stopped
 
   seerr:
-    image: ghcr.io/linuxserver/seerr
+    image: ghcr.io/seerr-team/seerr
     container_name: seerr
     hostname: seerr
     environment:
